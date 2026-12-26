@@ -41,22 +41,57 @@
 		{ "RemoveEntity": "cafea715cbaa7af0" },
 		{ "RemoveEntity": "cafee6c572a3063c" },
 		{ "RemoveEntity": "cafefdadcfa3e212" },
-		{ "PatchEntity": ["cafe6665bf561094", { "SetName": "Mesh_Shirt" }] },
-		{ "PatchEntity": ["cafe6665bf561094", { "SetFactory": "[modules:/zbodypartentity.class].pc_entitytype" }] },
-		{ "PatchEntity": ["cafe6665bf561094", { "SetBlueprint": "[modules:/zbodypartentity.class].pc_entityblueprint" }] },
+		{
+			"PatchEntity": [
+				"cafe6665bf561094",
+				{ "SetName": "Mesh_Shirt" }
+			]
+		},
+		{
+			"PatchEntity": [
+				"cafe6665bf561094",
+				{
+					"SetFactory": "[modules:/zbodypartentity.class].pc_entitytype"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"cafe6665bf561094",
+				{
+					"SetBlueprint": "[modules:/zbodypartentity.class].pc_entityblueprint"
+				}
+			]
+		},
 		{
 			"PatchEntity": [
 				"cafe6665bf561094",
 				{
 					"AddProperty": [
 						"m_pMeshResource",
-						{ "type": "ZRuntimeResourceID", "value": { "resource": "00429014B789F1FC", "type": "normal" } }
+						{
+							"type": "ZRuntimeResourceID",
+							"value": {
+								"resource": "00429014B789F1FC",
+								"type": "normal"
+							}
+						}
 					]
 				}
 			]
 		},
-		{ "PatchEntity": ["cafe6665bf561094", { "RemoveExposedInterface": "ZClothColliderGroupAspect" }] },
-		{ "PatchEntity": ["cafe6665bf561094", { "RemoveExposedInterface": "ZBodyPartEntity" }] }
+		{
+			"PatchEntity": [
+				"cafe6665bf561094",
+				{ "RemoveExposedInterface": "ZClothColliderGroupAspect" }
+			]
+		},
+		{
+			"PatchEntity": [
+				"cafe6665bf561094",
+				{ "RemoveExposedInterface": "ZBodyPartEntity" }
+			]
+		}
 	],
 	"patchVersion": 7
 }

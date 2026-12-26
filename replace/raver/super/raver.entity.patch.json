@@ -24,7 +24,12 @@
 				{
 					"PatchPropertyValue": [
 						"m_eSoundFootwearType",
-						{ "Set": { "type": "EHM5SoundFootwearType", "value": "EFWT_LEATHER" } },
+						{
+							"Set": {
+								"type": "EHM5SoundFootwearType",
+								"value": "EFWT_LEATHER"
+							}
+						},
 						false
 					]
 				}

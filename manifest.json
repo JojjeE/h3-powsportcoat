@@ -3,11 +3,15 @@
 	"name": "The Prince of Wales Sportcoat",
 	"description": "A classy, tan, glen plaid flannel, sportcoat with slacks.",
 	"authors": ["Jojje"],
-	"version": "1.0.1",
-	"frameworkVersion": "3.0.0-rc.6",
+	"version": "2.0.0",
+	"frameworkVersion": "3.0.5",
 	"url": "https://github.com/JojjeE/h3-powsportcoat",
-	"conditions": { "supportedGames": ["h3"] },
-	"data": { "contentFolders": ["base"] },
+	"conditions": {
+		"supportedGames": ["h3"]
+	},
+	"data": {
+		"contentFolders": ["base"]
+	},
 	"options": [
 		{
 			"id": "pow-install",
@@ -169,7 +173,9 @@
 					"name": "No tie",
 					"description": "Don't use a tie.",
 					"image": "notie.jpg",
-					"data": { "contentFolders": ["patches/notie"] }
+					"data": {
+						"contentFolders": ["patches/notie"]
+					}
 				}
 			]
 		},

@@ -2,7 +2,12 @@
 	"factory": "[assembly:/_pro/characters/templates/hero/agent47/agent47_outfits.template?/outfit_agent47_princeofwales_heroa_v0.entitytemplate].pc_entitytemplate",
 	"blueprint": "[assembly:/_pro/characters/templates/hero/agent47/agent47_outfits.template?/outfit_agent47_princeofwales_heroa_v0.entitytemplate].pc_entityblueprint",
 	"patch": [
-		{ "PatchEntity": ["070706ab94777860", { "SetName": "Agent47_Gloves_Driving" }] },
+		{
+			"PatchEntity": [
+				"070706ab94777860",
+				{ "SetName": "Agent47_Gloves_Driving" }
+			]
+		},
 		{
 			"PatchEntity": [
 				"070706ab94777860",

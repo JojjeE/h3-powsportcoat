@@ -40,14 +40,38 @@
 					"factory": "[modules:/zglobaloutfitkit.class].pc_entitytype",
 					"blueprint": "[modules:/zglobaloutfitkit.class].pc_entityblueprint",
 					"properties": {
-						"m_eActorType": { "type": "EActorType", "value": "eAT_Hitman" },
-						"m_eSoundFootwearType": { "type": "EHM5SoundFootwearType", "value": "EFWT_LEATHER" },
-						"m_aCharSets": { "type": "TArray<SEntityTemplateReference>", "value": ["cafe3b2dd0555b39"] },
-						"m_sId": { "type": "ZGuid", "value": "b475132a-7149-4363-af90-31ec5aee609e" },
-						"m_bCanCallForHelp": { "type": "bool", "value": true },
-						"m_sCommonName": { "type": "ZString", "value": "PrinceofWales" },
-						"m_sTitle": { "type": "ZString", "value": "Prince of Wales" },
-						"m_eOutfitAICategory": { "type": "EOutfitAICategory", "value": "OAC_47Suit" },
+						"m_eActorType": {
+							"type": "EActorType",
+							"value": "eAT_Hitman"
+						},
+						"m_eSoundFootwearType": {
+							"type": "EHM5SoundFootwearType",
+							"value": "EFWT_LEATHER"
+						},
+						"m_aCharSets": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["cafe3b2dd0555b39"]
+						},
+						"m_sId": {
+							"type": "ZGuid",
+							"value": "b475132a-7149-4363-af90-31ec5aee609e"
+						},
+						"m_bCanCallForHelp": {
+							"type": "bool",
+							"value": true
+						},
+						"m_sCommonName": {
+							"type": "ZString",
+							"value": "PrinceofWales"
+						},
+						"m_sTitle": {
+							"type": "ZString",
+							"value": "Prince of Wales"
+						},
+						"m_eOutfitAICategory": {
+							"type": "EOutfitAICategory",
+							"value": "OAC_47Suit"
+						},
 						"m_rNameTextResource": {
 							"type": "ZRuntimeResourceID",
 							"value": {
@@ -62,8 +86,14 @@
 								"type": "normal"
 							}
 						},
-						"m_bHeroDisguiseAvailable": { "type": "bool", "value": true },
-						"m_bIsHitmanSuit": { "type": "bool", "value": true }
+						"m_bHeroDisguiseAvailable": {
+							"type": "bool",
+							"value": true
+						},
+						"m_bIsHitmanSuit": {
+							"type": "bool",
+							"value": true
+						}
 					}
 				}
 			]
@@ -77,7 +107,10 @@
 					"factory": "[assembly:/_pro/design/actor/profession.template?/prof_hero_signaturesuit.entitytemplate].pc_entitytype",
 					"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_hero_signaturesuit.entitytemplate].pc_entityblueprint",
 					"properties": {
-						"m_aHolders": { "type": "TArray<SEntityTemplateReference>", "value": ["cafeed554a89d098"] }
+						"m_aHolders": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["cafeed554a89d098"]
+						}
 					}
 				}
 			]
@@ -90,7 +123,12 @@
 					"name": "KeywordEntity_FOLEY_SUIT47",
 					"factory": "[assembly:/_pro/design/gamecore/keywords/keywordsound.template?/keywordentity_foley_outfit_suit47.entitytemplate].pc_entitytype",
 					"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordsound.template?/keywordentity_foley_outfit_suit47.entitytemplate].pc_entityblueprint",
-					"properties": { "m_rHolder": { "type": "SEntityTemplateReference", "value": "cafeed554a89d098" } }
+					"properties": {
+						"m_rHolder": {
+							"type": "SEntityTemplateReference",
+							"value": "cafeed554a89d098"
+						}
+					}
 				}
 			]
 		},
@@ -103,7 +141,10 @@
 					"factory": "[assembly:/_pro/design/gamecore/keywords/keywordgenericprofessionclasses.template?/keyword_prof_class_default.entitytemplate].pc_entitytype",
 					"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordgenericprofessionclasses.template?/keyword_prof_class_default.entitytemplate].pc_entityblueprint",
 					"properties": {
-						"m_aHolders": { "type": "TArray<SEntityTemplateReference>", "value": ["cafeed554a89d098"] }
+						"m_aHolders": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["cafeed554a89d098"]
+						}
 					}
 				}
 			]

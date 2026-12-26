@@ -38,7 +38,11 @@
 			"properties": {
 				"m_aCharacters": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": ["9a3e5b1a1711949a", "77623ace9ae497a0", "e942d5fc4c8f3a23"],
+					"value": [
+						"9a3e5b1a1711949a",
+						"77623ace9ae497a0",
+						"e942d5fc4c8f3a23"
+					],
 					"postInit": true
 				}
 			}

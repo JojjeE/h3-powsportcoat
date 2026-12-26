@@ -24,7 +24,12 @@
 				{
 					"PatchPropertyValue": [
 						"m_eOutfitAICategory",
-						{ "Set": { "type": "EOutfitAICategory", "value": "OAC_47Suit" } },
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_47Suit"
+							}
+						},
 						false
 					]
 				}
